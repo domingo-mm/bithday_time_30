@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "module": "ESNext", "moduleResolution": "bundler", "target": "ESNext",
+    "resolveJsonModule": true, "checkJs": false,
+    "paths": { "@/*": ["./src/*"], "@content/*": ["./content/*"] }
+  },
+  "include": ["src", "scripts", "content"]
+}

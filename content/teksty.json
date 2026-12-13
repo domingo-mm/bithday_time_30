@@ -1,0 +1,73 @@
+{
+  "$schema": "./schemat/teksty.schema.json",
+  "podgladLinku": {
+    "tytul": "30 lat minęło jak jeden dzień – zaproszenie",
+    "opis": "{imie} zaprasza na 30. urodziny: {data}. Potwierdzenie zajmuje 30 sekund."
+  },
+  "hero": {
+    "nadtytul": "Fotobudka otwarta · {data}",
+    "naglowek": "Cztery miny, jedna *trzydziestka*.",
+    "motto": "30 lat minęło jak jeden dzień.",
+    "opis": "{imie} zaprasza na urodziny. Będą zdjęcia, będzie tort, będą czapeczki — przebrania obowiązkowo-dobrowolne.",
+    "przyciskGlowny": "Wpadam do fotobudki",
+    "przyciskKalendarz": "📅 Do kalendarza"
+  },
+  "zdjecia": [
+    { "plik": "glowa-bez.webp", "podpis": "Ujęcie 1: powaga", "tlo": ["#f6c9a8", "#f39a7b"] },
+    { "plik": "glowa-czapka.webp", "podpis": "Ujęcie 2: tryb imprezy", "tlo": ["#cfe3ff", "#9ec0ff"] },
+    { "plik": "glowa-okulary-pixel.webp", "podpis": "Ujęcie 3: 30? spoko", "tlo": ["#ffe48a", "#ffc43d"] },
+    { "plik": "glowa-czapka-gwiazdy.webp", "podpis": "Ujęcie 4: pełen odlot", "tlo": ["#e7d3ff", "#c4a2ff"] }
+  ],
+  "fakty": {
+    "kiedy": "Kiedy",
+    "gdzie": "Gdzie",
+    "potwierdzDo": "Potwierdź do",
+    "brakMiejsca": "Miejsce podam wkrótce",
+    "przycisk": "Będę"
+  },
+  "formularz": {
+    "naglowek": "Zarezerwuj kadr",
+    "opis": "Potwierdź do *{termin}*, żebym wiedział, ilu czapeczek potrzebujemy.",
+    "imie": "Imię i nazwisko",
+    "imiePrzyklad": "np. Anna Nowak",
+    "email": "E-mail",
+    "emailPrzyklad": "anna@przyklad.pl",
+    "emailPodpowiedz": "Tylko po to, żebym mógł przypomnieć o imprezie.",
+    "obecnosc": "Będziesz?",
+    "obecnoscTak": "Będę! 🎉",
+    "obecnoscNie": "Nie dam rady",
+    "partner": "Z mężem / żoną?",
+    "partnerTak": "Tak, we dwoje",
+    "partnerNie": "Nie, sam(a)",
+    "dzieci": "Z dzieciakami?",
+    "dzieciTak": "Tak",
+    "dzieciNie": "Nie",
+    "ileDzieci": "Ile dzieciaków?",
+    "razem": "Razem:",
+    "uwagi": "Uwagi",
+    "opcjonalnie": "(opcjonalnie)",
+    "uwagiPrzyklad": "np. dieta, alergie, piosenka na karaoke",
+    "wyslijTak": "Potwierdzam obecność",
+    "wyslijNie": "Wyślij odpowiedź",
+    "wysylam": "Wysyłam…",
+    "prywatnosc": "🔒 Odpowiedź trafia tylko do mnie, mailem. Bez reklam i ciasteczek."
+  },
+  "bledy": {
+    "imie": "Wpisz imię i nazwisko (np. Anna Nowak).",
+    "email": "Ten e-mail wygląda na niepełny.",
+    "wybor": "Zaznacz jedną opcję.",
+    "dzieci": "Podaj liczbę dzieci od 1 do 10.",
+    "wysylka": "Nie udało się wysłać. Sprawdź internet i spróbuj ponownie. Twoje odpowiedzi zostały w formularzu."
+  },
+  "poWyslaniu": {
+    "takTytul": "Dzięki, {gosc}! Do zobaczenia 🎉",
+    "takOpis": "Zapisałem: {osoby}. Dodaj imprezę do kalendarza, żeby nie wypadło z głowy.",
+    "nieTytul": "Szkoda, {gosc}!",
+    "nieOpis": "Dzięki za odpowiedź. Zjem za Ciebie kawałek tortu. Albo dwa.",
+    "kalendarz": "📅 Dodaj do kalendarza",
+    "dojazd": "📍 Jak dojechać",
+    "jeszczeRaz": "Wyślij kolejną odpowiedź"
+  },
+  "pasekNaTelefonie": "Potwierdź obecność",
+  "stopka": "Zaproszenie od {imie} 📸"
+}

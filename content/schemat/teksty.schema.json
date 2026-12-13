@@ -1,0 +1,301 @@
+{
+  "type": "object",
+  "required": [
+    "podgladLinku",
+    "hero",
+    "zdjecia",
+    "fakty",
+    "formularz",
+    "bledy",
+    "poWyslaniu",
+    "pasekNaTelefonie",
+    "stopka"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "podgladLinku": {
+      "type": "object",
+      "required": [
+        "tytul",
+        "opis"
+      ],
+      "properties": {
+        "tytul": {
+          "type": "string"
+        },
+        "opis": {
+          "type": "string",
+          "description": "Możesz użyć: {imie}, {data}, {godzina}, {termin}."
+        }
+      }
+    },
+    "hero": {
+      "type": "object",
+      "required": [
+        "nadtytul",
+        "naglowek",
+        "motto",
+        "opis",
+        "przyciskGlowny",
+        "przyciskKalendarz"
+      ],
+      "properties": {
+        "nadtytul": {
+          "type": "string"
+        },
+        "naglowek": {
+          "type": "string",
+          "description": "Słowo między *gwiazdkami* dostaje kolor i podkreślenie."
+        },
+        "motto": {
+          "type": "string"
+        },
+        "opis": {
+          "type": "string",
+          "description": "Możesz użyć: {imie}, {data}, {godzina}, {termin}."
+        },
+        "przyciskGlowny": {
+          "type": "string"
+        },
+        "przyciskKalendarz": {
+          "type": "string"
+        }
+      }
+    },
+    "zdjecia": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "plik",
+          "podpis",
+          "tlo"
+        ],
+        "properties": {
+          "plik": {
+            "type": "string",
+            "description": "Nazwa pliku z folderu public/img."
+          },
+          "podpis": {
+            "type": "string"
+          },
+          "tlo": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "string"
+            },
+            "description": "Dwa kolory tła (gradient)."
+          }
+        }
+      }
+    },
+    "fakty": {
+      "type": "object",
+      "required": [
+        "kiedy",
+        "gdzie",
+        "potwierdzDo",
+        "brakMiejsca",
+        "przycisk"
+      ],
+      "properties": {
+        "kiedy": {
+          "type": "string"
+        },
+        "gdzie": {
+          "type": "string"
+        },
+        "potwierdzDo": {
+          "type": "string"
+        },
+        "brakMiejsca": {
+          "type": "string"
+        },
+        "przycisk": {
+          "type": "string"
+        }
+      }
+    },
+    "formularz": {
+      "type": "object",
+      "required": [
+        "naglowek",
+        "opis",
+        "imie",
+        "imiePrzyklad",
+        "email",
+        "emailPrzyklad",
+        "emailPodpowiedz",
+        "obecnosc",
+        "obecnoscTak",
+        "obecnoscNie",
+        "partner",
+        "partnerTak",
+        "partnerNie",
+        "dzieci",
+        "dzieciTak",
+        "dzieciNie",
+        "ileDzieci",
+        "razem",
+        "uwagi",
+        "opcjonalnie",
+        "uwagiPrzyklad",
+        "wyslijTak",
+        "wyslijNie",
+        "wysylam",
+        "prywatnosc"
+      ],
+      "properties": {
+        "naglowek": {
+          "type": "string",
+          "description": "Słowo między *gwiazdkami* dostaje kolor i podkreślenie."
+        },
+        "opis": {
+          "type": "string",
+          "description": "Możesz użyć: {imie}, {data}, {godzina}, {termin}."
+        },
+        "imie": {
+          "type": "string"
+        },
+        "imiePrzyklad": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        },
+        "emailPrzyklad": {
+          "type": "string"
+        },
+        "emailPodpowiedz": {
+          "type": "string"
+        },
+        "obecnosc": {
+          "type": "string"
+        },
+        "obecnoscTak": {
+          "type": "string"
+        },
+        "obecnoscNie": {
+          "type": "string"
+        },
+        "partner": {
+          "type": "string"
+        },
+        "partnerTak": {
+          "type": "string"
+        },
+        "partnerNie": {
+          "type": "string"
+        },
+        "dzieci": {
+          "type": "string"
+        },
+        "dzieciTak": {
+          "type": "string"
+        },
+        "dzieciNie": {
+          "type": "string"
+        },
+        "ileDzieci": {
+          "type": "string"
+        },
+        "razem": {
+          "type": "string"
+        },
+        "uwagi": {
+          "type": "string"
+        },
+        "opcjonalnie": {
+          "type": "string"
+        },
+        "uwagiPrzyklad": {
+          "type": "string"
+        },
+        "wyslijTak": {
+          "type": "string"
+        },
+        "wyslijNie": {
+          "type": "string"
+        },
+        "wysylam": {
+          "type": "string"
+        },
+        "prywatnosc": {
+          "type": "string"
+        }
+      }
+    },
+    "bledy": {
+      "type": "object",
+      "required": [
+        "imie",
+        "email",
+        "wybor",
+        "dzieci",
+        "wysylka"
+      ],
+      "properties": {
+        "imie": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        },
+        "wybor": {
+          "type": "string"
+        },
+        "dzieci": {
+          "type": "string"
+        },
+        "wysylka": {
+          "type": "string"
+        }
+      }
+    },
+    "poWyslaniu": {
+      "type": "object",
+      "required": [
+        "takTytul",
+        "takOpis",
+        "nieTytul",
+        "nieOpis",
+        "kalendarz",
+        "dojazd",
+        "jeszczeRaz"
+      ],
+      "properties": {
+        "takTytul": {
+          "type": "string"
+        },
+        "takOpis": {
+          "type": "string"
+        },
+        "nieTytul": {
+          "type": "string"
+        },
+        "nieOpis": {
+          "type": "string"
+        },
+        "kalendarz": {
+          "type": "string"
+        },
+        "dojazd": {
+          "type": "string"
+        },
+        "jeszczeRaz": {
+          "type": "string"
+        }
+      }
+    },
+    "pasekNaTelefonie": {
+      "type": "string"
+    },
+    "stopka": {
+      "type": "string"
+    }
+  }
+}

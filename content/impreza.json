@@ -1,0 +1,12 @@
+{
+  "$schema": "./schemat/impreza.schema.json",
+  "imie": "Domingo",
+  "start": "2027-02-06T15:30",
+  "czasTrwaniaGodz": 6,
+  "miejsce": "",
+  "adres": "",
+  "potwierdzDo": "2027-01-15",
+  "email": "",
+  "sheetUrl": "https://script.google.com/macros/s/AKfycbw56XnnRdSPAiL-VosX4KMEwETBlRQPqrJ4_4RpQnsJqnZsR-_XJ6aM8YcCjjOdMrYPXQ/exec",
+  "pokazLicznik": true
+}
