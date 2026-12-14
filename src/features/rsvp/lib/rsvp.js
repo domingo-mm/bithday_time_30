@@ -37,7 +37,7 @@ export const toSheet = (a) => ({
 export function toMail(a) {
   const s = toSheet(a);
   return {
-    "Imię i nazwisko": s.imie, "E-mail": s.email, "Obecność": s.obecnosc, "Z mężem / żoną": s.partner,
+    "Imię i nazwisko": s.imie, "E-mail": s.email, "Obecność": s.obecnosc, "Z osobą towarzyszącą": s.partner,
     "Z dziećmi": s.dzieci, "Liczba dzieci": String(s.liczbaDzieci), "Razem osób": String(s.razem), "Uwagi": s.uwagi,
     _subject: `🎂 30-tka: ${s.imie} – ${isComing(a) ? `BĘDZIE (${peopleLabel(s.razem)})` : "nie przyjdzie"}`,
     _replyto: s.email, _template: "table", _captcha: "false", _honey: a.honey,
