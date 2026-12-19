@@ -9,7 +9,8 @@ export function createEvent(raw) {
     stamp: dotDate(raw.start, " · "),
     start: raw.start, end: addHours(raw.start, raw.czasTrwaniaGodz),
     venue: raw.miejsce.trim(), address: raw.adres.trim(), place,
-    mapUrl: place ? "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(place) : "",
+    // własna pinezka z Google Maps ma pierwszeństwo, inaczej szukamy po nazwie i adresie
+    mapUrl: raw.mapa?.trim() || (place ? "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(place) : ""),
     placeholders: { imie: raw.imie, data: date, godzina: time, termin: deadline },
   };
 }

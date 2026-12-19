@@ -20,7 +20,10 @@
       </div>
       <div><dt>{t.potwierdzDo}</dt><dd>{event.deadline}</dd></div>
     </dl>
-    <Button href="#potwierdz" variant="ink">{t.przycisk}</Button>
+    <div class="actions">
+      {#if event.mapUrl}<Button href={event.mapUrl} variant="ghost" target="_blank" rel="noopener">{t.mapa}</Button>{/if}
+      <Button href="#potwierdz" variant="ink">{t.przycisk}</Button>
+    </div>
   </div>
 </Paper>
 </div>
@@ -31,9 +34,10 @@
   dl { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 20px; }
   dt { font-size: 14px; color: var(--muted); }
   dd { margin: 2px 0 0; font-size: 17px; font-weight: 700; line-height: 1.35; }
-  a { color: var(--accent-strong); text-underline-offset: 3px; }
+  dd a { color: var(--accent-strong); text-underline-offset: 3px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .actions > :global(*) { flex: 1 1 auto; }
   @container (min-width: 520px) {
-    .row { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
     dl { grid-template-columns: 1.25fr 1.25fr 1fr; }
   }
 </style>

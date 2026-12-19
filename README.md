@@ -6,7 +6,7 @@ Wszystko siedzi w folderze `content/`. Kodu nie trzeba dotykać.
 
 | Plik | Co w nim jest |
 |---|---|
-| `content/impreza.json` | data, godzina, miejsce, adres, termin potwierdzenia, adres arkusza |
+| `content/impreza.json` | data, godzina, miejsce, adres, pinezka z mapy, termin potwierdzenia, adres arkusza |
 | `content/teksty.json` | napisy na stronie, podpisy i tła zdjęć |
 | `public/img/` | zdjęcia (nazwy plików wpisujesz w `teksty.json`) |
 
@@ -16,6 +16,7 @@ Zasady:
 - Słowo w `*gwiazdkach*` w nagłówku dostaje kolor i podkreślenie.
 - Datę wpisujesz raz (`start`). Dzień tygodnia, data na pasku zdjęć i link do Kalendarza Google liczą się same.
 - Puste `miejsce` i `adres` = na stronie widać „Miejsce podam wkrótce”.
+- `mapa`: link do pinezki z Google Maps (Udostępnij → Kopiuj link). Przycisk „Otwórz w Mapach Google” i „Jak dojechać” prowadzą wtedy dokładnie w to miejsce. Puste = mapa szuka po nazwie i adresie.
 - Gdy w JSON jest błąd, `pnpm build` zatrzyma się i napisze po polsku, co poprawić.
 
 ## Arkusz Google z listą gości

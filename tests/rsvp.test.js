@@ -37,6 +37,12 @@ test("data i kalendarz nie zależą od strefy czasowej", () => {
   assert.equal(q.get("ctz"), "Europe/Warsaw");
   assert.equal(q.get("location"), "Sala, ul. A 1, Miasto");
 });
+test("link do mapy: własna pinezka albo wyszukiwanie po adresie", () => {
+  const base = { imie: "X", start: "2027-02-06T15:30", czasTrwaniaGodz: 6, miejsce: "Sala", adres: "ul. A 1", potwierdzDo: "2027-01-24" };
+  assert.equal(createEvent({ ...base, mapa: "https://maps.app.goo.gl/abc" }).mapUrl, "https://maps.app.goo.gl/abc");
+  assert.equal(createEvent({ ...base, mapa: "" }).mapUrl, "https://www.google.com/maps/search/?api=1&query=Sala%2C%20ul.%20A%201");
+  assert.equal(createEvent(base).mapUrl, createEvent({ ...base, mapa: " " }).mapUrl);
+});
 test("treści w content/ są poprawne", () => { loadContent(); });
 test("walidator treści łapie błędy", () => {
   assert.equal(check({ a: 1 }, { type: "object", required: ["a", "b"], properties: { a: { type: "string" } } }).length, 2);
